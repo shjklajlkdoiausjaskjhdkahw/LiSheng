@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>升升的秘密基地（非请勿入）</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Dancing+Script&family=Courier+Prime&display=swap"
+        rel="stylesheet">
+    <!-- 设置favicon -->
+    <link rel="icon" type="image/svg+xml" href="picture/私密空间.svg">
+</head>
+
+<body>
+    <!-- 背景音乐 -->
+    <audio id="background-music" loop autoplay>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        您的浏览器不支持音频元素。
+    </audio>
+
+    <!-- 加载页 -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="glitch-text">Loading 升升的秘密基地.exe...</div>
+            <div id="countdown" class="countdown">3</div>
+            <div class="loading-image"
+                style="background-image: url('picture/和善的微笑.jpg'); background-size: contain; background-position: center; background-repeat: no-repeat; background-color: #000;">
+                <div class="glitch-effect"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 主页面 -->
+    <div id="main-page" class="main-page hidden">
+        <!-- CRT扫描线效果 -->
+        <div class="crt-scanlines"></div>
+
+        <!-- 头部警告 -->
+        <header class="warning-header">
+            <div class="warning-text">WARNING: 史上最强生物 升升 即将登场。请准备好您的笑声和胃药。</div>
+        </header>
+
+        <!-- 区域1：黑历史档案馆 -->
+        <section id="black-history" class="section black-history">
+            <h2 class="section-title glitch-text">黑历史档案馆</h2>
+
+            <div class="archive-container">
+                <!-- 档案卡片1 -->
+                <div class="archive-card">
+                    <div class="card-header">
+                        <h3>机密档案：事件 1</h3>
+                    </div>
+                    <div class="card-content">
+                        <div class="glitch-image-container">
+                            <video class="archive-video" autoplay loop muted playsinline>
+                                <source src="picture/大口吃瓜.mp4" type="video/mp4">
+                                您的浏览器不支持视频播放。
+                            </video>
+                            <div class="confidential-watermark">CONFIDENTIAL</div>
+                        </div>
+                        <p class="archive-description">回到那个夏天，你还会吃那个西瓜吗？</p>
+                    </div>
+                </div>
+
+                <!-- 档案卡片2 -->
+                <div class="archive-card">
+                    <div class="card-header">
+                        <h3>机密档案：事件 2</h3>
+                    </div>
+                    <div class="card-content">
+                        <div class="glitch-image-container">
+                            <video class="archive-video" autoplay loop muted playsinline>
+                                <source src="picture/健身房健身.mp4" type="video/mp4">
+                                您的浏览器不支持视频播放。
+                            </video>
+                            <div class="confidential-watermark">CONFIDENTIAL</div>
+                        </div>
+                        <p class="archive-description">铁证如山：这是升升在健身房健身的珍贵影像。</p>
+                    </div>
+                </div>
+
+                <!-- 档案卡片3 -->
+                <div class="archive-card">
+                    <div class="card-header">
+                        <h3>机密档案：事件 3</h3>
+                    </div>
+                    <div class="card-content">
+                        <div class="glitch-image-container">
+                            <video class="archive-video" autoplay loop muted playsinline>
+                                <source src="picture/流口水.mp4" type="video/mp4">
+                                您的浏览器不支持视频播放。
+                            </video>
+                            <div class="confidential-watermark">CONFIDENTIAL</div>
+                        </div>
+                        <p class="archive-description">你以为这是AI?其实这是升升看到美女流口水的珍贵影像。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 彩蛋按钮1 -->
+            <button id="trick-button" class="trick-button glitch-text">点击看升升的帅照</button>
+        </section>
+
+        <!-- 区域2：友谊逆转时刻 -->
+        <section id="friendship-turnaround" class="section friendship-turnaround">
+            <h2 class="section-title elegant-text">友谊逆转时刻</h2>
+
+            <div class="elegant-gallery">
+                <div class="elegant-photo-frame">
+                    <div class="elegant-image"
+                        style="background-image: url('picture/车站.jpg'); background-size: cover; background-position: center;">
+                    </div>
+                </div>
+                <div class="elegant-photo-frame">
+                    <div class="elegant-image"
+                        style="background-image: url('picture/高中帅照.jpg'); background-size: cover; background-position: center;">
+                    </div>
+                </div>
+                <div class="elegant-photo-frame">
+                    <div class="elegant-image"
+                        style="background-image: url('picture/公园.jpg'); background-size: cover; background-position: center;">
+                    </div>
+                </div>
+                <div class="elegant-photo-frame">
+                    <div class="elegant-image"
+                        style="background-image: url('picture/合照.jpg'); background-size: cover; background-position: center;">
+                    </div>
+                </div>
+                <div class="elegant-photo-frame">
+                    <div class="elegant-image"
+                        style="background-image: url('picture/健身.jpg'); background-size: cover; background-position: center;">
+                    </div>
+                </div>
+                <div class="elegant-photo-frame">
+                    <div class="elegant-image"
+                        style="background-image: url('picture/坤坤升升.jpg'); background-size: cover; background-position: center;">
+                    </div>
+                </div>
+                <div class="elegant-photo-frame">
+                    <div class="elegant-image"
+                        style="background-image: url('picture/溜冰.jpg'); background-size: cover; background-position: center;">
+                    </div>
+                </div>
+                <div class="elegant-photo-frame">
+                    <div class="elegant-image"
+                        style="background-image: url('picture/猫眼升升.jpg'); background-size: cover; background-position: center;">
+                    </div>
+                </div>
+                <div class="elegant-photo-frame">
+                    <div class="elegant-image"
+                        style="background-image: url('picture/你的名字升升.jpg'); background-size: cover; background-position: center;">
+                    </div>
+                </div>
+                <div class="elegant-photo-frame">
+                    <div class="elegant-image"
+                        style="background-image: url('picture/日落升升.jpg'); background-size: cover; background-position: center;">
+                    </div>
+                </div>
+                <div class="elegant-photo-frame">
+                    <div class="elegant-image"
+                        style="background-image: url('picture/碳烤升升.jpg'); background-size: cover; background-position: center;">
+                    </div>
+                </div>
+                <div class="elegant-photo-frame">
+                    <div class="elegant-image"
+                        style="background-image: url('picture/我有一计.jpg'); background-size: cover; background-position: center;">
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- 祝福信 -->
+            <div class="letter-container">
+                <div class="letter-header elegant-text">系统错误：检测到真情实感，请注意查收。</div>
+                <div class="letter-content">
+                    <p>亲爱的升升：</p>
+                    <p>今天是你的生日，虽然前面给你看了那么多黑历史，但其实我想说...</p>
+                    <p>你是我最好的朋友，感谢你一直以来的陪伴和支持。</p>
+                    <p>愿你的生日充满快乐，愿你未来的每一天都顺顺利利！</p>
+                    <p class="letter-signature">你最严厉的父亲</p>
+                    <p class="letter-date">2024年11月16日</p>
+                </div>
+            </div>
+
+            <!-- 彩蛋按钮2 -->
+            <button id="friendship-button" class="friendship-button elegant-text">友谊万岁</button>
+        </section>
+
+        <!-- 底部/音乐控制 -->
+        <footer class="footer">
+            <div class="music-control">
+                <div class="radio-icon"></div>
+                <div class="music-info">
+                    <div class="current-song glitch-text">正在播放：《小星星》魔性版</div>
+                    <button id="music-toggle" class="music-toggle glitch-text">点击关闭噪音（切换到感人BGM）</button>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- 彩蛋弹窗 -->
+    <div id="trick-popup" class="popup hidden">
+        <div class="popup-content">
+            <div class="popup-text glitch-text">404 NOT FOUND，再找找看？</div>
+            <button id="close-popup" class="close-button glitch-text">关闭</button>
+        </div>
+    </div>
+
+    <!-- 友谊彩蛋弹窗 -->
+    <div id="friendship-popup" class="popup hidden friendship-popup">
+        <div class="popup-content">
+            <div class="popup-text elegant-text">生日快乐！父亲永远爱你！</div>
+        </div>
+    </div>
+
+    <!-- 彩带效果 -->
+    <div id="confetti-container" class="confetti-container hidden"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,564 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier Prime', monospace;
+    background-color: #1a1a1a;
+    color: #00FF00;
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* CRT扫描线效果 */
+.crt-scanlines {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: repeating-linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.15),
+        rgba(0, 0, 0, 0.15) 1px,
+        transparent 1px,
+        transparent 2px
+    );
+    pointer-events: none;
+    z-index: 9999;
+}
+
+/* 故障文字效果 */
+.glitch-text {
+    font-family: 'Press Start 2P', cursive;
+    position: relative;
+    color: #00FF00;
+    text-transform: uppercase;
+    animation: glitch 1s infinite;
+}
+
+@keyframes glitch {
+    0%, 100% {
+        transform: translate(0);
+    }
+    20% {
+        transform: translate(-2px, 2px);
+    }
+    40% {
+        transform: translate(-2px, -2px);
+    }
+    60% {
+        transform: translate(2px, 2px);
+    }
+    80% {
+        transform: translate(2px, -2px);
+    }
+}
+
+/* 优雅文字效果 */
+.elegant-text {
+    font-family: 'Dancing Script', cursive;
+    color: #333;
+    font-size: 2rem;
+}
+
+/* 加载页 */
+.loading-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+}
+
+.loading-content {
+    text-align: center;
+}
+
+.loading-content .glitch-text {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.countdown {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 4rem;
+    color: #FF0000;
+    margin-bottom: 30px;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 50% {
+        opacity: 1;
+    }
+    51%, 100% {
+        opacity: 0;
+    }
+}
+
+.loading-image {
+    width: 300px;
+    height: 300px;
+    margin: 0 auto;
+    background-color: #333;
+    border: 3px solid #00FF00;
+    position: relative;
+    overflow: hidden;
+}
+
+.loading-image .glitch-effect {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, #FF0000, #FFFF00, #00FF00, #00FFFF);
+    animation: glitch-move 2s infinite;
+    opacity: 0.5;
+}
+
+@keyframes glitch-move {
+    0%, 100% {
+        transform: translate(0);
+    }
+    25% {
+        transform: translate(-10px, 10px);
+    }
+    50% {
+        transform: translate(10px, -10px);
+    }
+    75% {
+        transform: translate(-5px, 5px);
+    }
+}
+
+/* 主页面 */
+.main-page {
+    position: relative;
+}
+
+/* 警告头部 */
+.warning-header {
+    background-color: #FF0000;
+    color: #FFFFFF;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 5px solid #FFFF00;
+}
+
+.warning-text {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 1rem;
+    text-transform: uppercase;
+    animation: blink 2s infinite;
+}
+
+/* 通用区域样式 */
+.section {
+    padding: 50px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+}
+
+/* 黑历史档案馆 */
+.black-history {
+    background-color: #1a1a1a;
+}
+
+.archive-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.archive-card {
+    background-color: #2a2a2a;
+    border: 3px dashed #FF0000;
+    padding: 20px;
+    position: relative;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+}
+
+.card-header {
+    background-color: #FF0000;
+    color: #FFFFFF;
+    padding: 10px;
+    margin: -20px -20px 20px -20px;
+    text-align: center;
+    border-bottom: 3px solid #FFFF00;
+}
+
+.card-header h3 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.8rem;
+}
+
+.glitch-image-container {
+    position: relative;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.archive-image, .archive-video {
+    width: 100%;
+    height: 200px;
+    background-color: #333;
+    border: 2px solid #00FF00;
+    margin-bottom: 10px;
+    position: relative;
+    animation: glitch-image 3s infinite;
+    object-fit: contain;
+}
+
+@keyframes glitch-image {
+    0%, 100% {
+        transform: translate(0);
+        box-shadow: 0 0 10px rgba(0, 255, 0, 0.5);
+    }
+    25% {
+        transform: translate(-2px, 2px);
+        box-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+    }
+    50% {
+        transform: translate(2px, -2px);
+        box-shadow: 0 0 10px rgba(255, 255, 0, 0.5);
+    }
+    75% {
+        transform: translate(-1px, 1px);
+        box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+    }
+}
+
+.confidential-watermark {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+    font-family: 'Press Start 2P', cursive;
+    font-size: 1.5rem;
+    color: rgba(255, 0, 0, 0.2);
+    text-transform: uppercase;
+    pointer-events: none;
+}
+
+.archive-description {
+    color: #FF0000;
+    font-size: 1rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+.trick-button {
+    display: block;
+    margin: 0 auto;
+    padding: 15px 30px;
+    background-color: #FFFF00;
+    color: #000;
+    border: 3px solid #FF0000;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.trick-button:hover {
+    background-color: #FF0000;
+    color: #FFFF00;
+    transform: scale(1.1);
+}
+
+/* 友谊逆转时刻 */
+.friendship-turnaround {
+    background-color: #f8f8f8;
+    color: #333;
+    transition: all 1s ease;
+}
+
+.elegant-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.elegant-photo-frame {
+    background-color: #fff;
+    padding: 20px;
+    border: 10px solid #d4af37;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.elegant-image, .elegant-video {
+    width: 100%;
+    height: 200px;
+    background-color: #e0e0e0;
+    border: 2px solid #ccc;
+    object-fit: contain;
+}
+
+/* 祝福信 */
+.letter-container {
+    max-width: 800px;
+    margin: 0 auto 50px;
+    background-color: #f5f5dc;
+    padding: 40px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.letter-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: repeating-linear-gradient(
+        45deg,
+        transparent,
+        transparent 10px,
+        rgba(0, 0, 0, 0.05) 10px,
+        rgba(0, 0, 0, 0.05) 20px
+    );
+    pointer-events: none;
+}
+
+.letter-header {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #8b4513;
+}
+
+.letter-content {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.5rem;
+    color: #333;
+    line-height: 2;
+    position: relative;
+    z-index: 1;
+}
+
+.letter-content p {
+    margin-bottom: 20px;
+}
+
+.letter-signature {
+    text-align: right;
+    margin-top: 40px;
+    font-weight: bold;
+}
+
+.letter-date {
+    text-align: right;
+    font-size: 1.2rem;
+}
+
+.friendship-button {
+    display: block;
+    margin: 0 auto;
+    padding: 15px 30px;
+    background-color: #d4af37;
+    color: #fff;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.friendship-button:hover {
+    background-color: #b8860b;
+    transform: scale(1.1);
+}
+
+/* 底部 */
+.footer {
+    background-color: #1a1a1a;
+    padding: 30px 20px;
+    border-top: 5px solid #00FF00;
+}
+
+.music-control {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.radio-icon {
+    width: 80px;
+    height: 80px;
+    background-color: #333;
+    border-radius: 10px;
+    border: 3px solid #00FF00;
+    position: relative;
+}
+
+.radio-icon::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 40px;
+    height: 40px;
+    background-color: #00FF00;
+    border-radius: 50%;
+}
+
+.music-info {
+    flex: 1;
+}
+
+.current-song {
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.music-toggle {
+    padding: 10px 20px;
+    background-color: #00FF00;
+    color: #000;
+    border: 3px solid #000;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.music-toggle:hover {
+    background-color: #000;
+    color: #00FF00;
+}
+
+/* 弹窗 */
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+}
+
+.popup-content {
+    background-color: #000;
+    padding: 40px;
+    border: 5px solid #FF0000;
+    text-align: center;
+    box-shadow: 0 0 30px rgba(255, 0, 0, 0.7);
+}
+
+.popup-text {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+}
+
+.close-button {
+    padding: 10px 20px;
+    background-color: #00FF00;
+    color: #000;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.close-button:hover {
+    background-color: #FF0000;
+    color: #fff;
+}
+
+/* 友谊弹窗 */
+.friendship-popup .popup-content {
+    background-color: #fff;
+    border: 5px solid #d4af37;
+    box-shadow: 0 0 30px rgba(212, 175, 55, 0.7);
+}
+
+/* 彩带效果 */
+.confetti-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9998;
+}
+
+.confetti {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background-color: #FF0000;
+    animation: confetti-fall linear infinite;
+}
+
+@keyframes confetti-fall {
+    0% {
+        transform: translateY(-100vh) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .elegant-text {
+        font-size: 1.5rem;
+    }
+    
+    .letter-content {
+        font-size: 1.2rem;
+    }
+    
+    .music-control {
+        flex-direction: column;
+        text-align: center;
+    }
+}
